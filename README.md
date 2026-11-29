@@ -77,7 +77,7 @@ Then open `http://localhost:5000` **[or the port your app uses]** in your browse
 
 - **Algorithm:** Multiple Linear Regression
 - **Dataset:** 1,200+ Pune property records
-- **Test score:** **[R² = ____, MAE/RMSE = ____: only the real numbers you measured]**
+- **Test score**
 
 ## ⚠️ Limitations
 
